@@ -1,0 +1,52 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/
+valu_8bit
+Z0 !s110 1796112965
+!i10b 1
+!s100 VkX>3nJoFKn5=^VfZB_aF3
+ICZ?U?i7c94z5:3^4>Yez02
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dD:/8bit_ALU_Project
+w1796112573
+8D:/8bit_ALU_Project/RTL/alu_8bit.v
+FD:/8bit_ALU_Project/RTL/alu_8bit.v
+L0 2
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1796112965.000000
+!s107 D:/8bit_ALU_Project/RTL/alu_8bit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/8bit_ALU_Project/RTL/alu_8bit.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+valu_8bit_tb
+R0
+!i10b 1
+!s100 f9`IC;f3E:hkPR@f=BSf33
+IIdz?<<oWI<4`3b8QUEn;k3
+R1
+R2
+w1796112766
+8D:/8bit_ALU_Project/TB/alu_8bit_tb.v
+FD:/8bit_ALU_Project/TB/alu_8bit_tb.v
+L0 4
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/8bit_ALU_Project/TB/alu_8bit_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/8bit_ALU_Project/TB/alu_8bit_tb.v|
+!i113 1
+R5
+R6
